@@ -48,6 +48,7 @@ Every pane is a Lua file you own. These add to it:
 
 - **[publish](https://github.com/Thurbeen/publish)** — Gates committed work before it leaves the machine: adversarial review, tests, lint and docs, then push, open the change request and answer every review.
 - **[thurview](https://github.com/Thurbeen/thurview)** — Your coding agent reviews an opened pull or merge request on the forge, one summary and one thread per finding, and keeps it current until it merges.
+- **[thurstack](https://github.com/Thurbeen/thurstack)** — Turns a coding agent into a software factory: a ticket, an alert or a request through refine, build, review, merge and release, asking a person only when a step is hard to undo. Plain-markdown skills, and a Fleet plugin that runs them as Fleet Tasks.
 
 ## 🧰 More
 
