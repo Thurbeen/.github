@@ -28,7 +28,11 @@ irm https://raw.githubusercontent.com/Thurbeen/thurbox/main/scripts/install.ps1 
 
 Every pane is a Lua file you own. These add to it:
 
-- **[thurbox-info-panel](https://github.com/Thurbeen/thurbox-info-panel)** — Session, git, agent, account quota and system readouts beside the terminal.
+- **[thurbox-info-panel](https://github.com/Thurbeen/thurbox-info-panel)** — Session, git, agent, account quota and system readouts beside the terminal, drawn as framed cards that fit the 38-column column.
+- **[thurbox-status-cards](https://github.com/Thurbeen/thurbox-status-cards)** — The session column as cards, grouped by what each session needs from you, with the session tree one key away.
+- **[thurbox-modeline](https://github.com/Thurbeen/thurbox-modeline)** — One row above the status band: the selected session's place, branch and diff, the count of sessions in each state, the agent, machine load and a clock.
+- **[thurbox-mission-control](https://github.com/Thurbeen/thurbox-mission-control)** — Every session at once as a live tile: `alt+o` opens the wall, `v` cycles three layouts, `enter` opens one.
+- **[thurbox-zen-rail](https://github.com/Thurbeen/thurbox-zen-rail)** — Gives the agent pane almost the full width: the hidden session list becomes a rail of status dots, with a peek card and a jump to the session that needs you.
 - **[thurbox-code-review](https://github.com/Thurbeen/thurbox-code-review)** — A Review tab beside Agent and Shell: the session's diff against its base branch, with notes sent to the agent.
 - **[thurbox-auto-continue](https://github.com/Thurbeen/thurbox-auto-continue)** — When a Claude Code session hits its usage limit, waits for the reset and types `continue`, once. No LLM involved.
 - **[thurbox-fleetlens](https://github.com/Thurbeen/thurbox-fleetlens)** — Fleet Lens: browse Fleet v3 resources, Tasks first, in one keyboard-first float.
@@ -49,6 +53,7 @@ Every pane is a Lua file you own. These add to it:
 - **[publish](https://github.com/Thurbeen/publish)** — Gates committed work before it leaves the machine: adversarial review, tests, lint and docs, then push, open the change request and answer every review.
 - **[thurview](https://github.com/Thurbeen/thurview)** — Your coding agent reviews an opened pull or merge request on the forge, one summary and one thread per finding, and keeps it current until it merges.
 - **[thurstack](https://github.com/Thurbeen/thurstack)** — Turns a coding agent into a software factory: a ticket, an alert or a request through refine, build, review, merge and release, asking a person only when a step is hard to undo. Plain-markdown skills, and a Fleet plugin that runs them as Fleet Tasks.
+- **[agent-playbooks](https://github.com/Thurbeen/agent-playbooks)** — An engine-neutral format for what happens between agent runs: one markdown file names the skill each stage runs, the typed outputs passed on, the gates and when the whole is done.
 
 ## 🧰 More
 
