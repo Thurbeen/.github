@@ -33,10 +33,10 @@ Every pane is a Lua file you own. These add to it:
 - **[thurbox-modeline](https://github.com/Thurbeen/thurbox-modeline)** — One row above the status band: the selected session's place, branch and diff, the count of sessions in each state, the agent, machine load and a clock.
 - **[thurbox-mission-control](https://github.com/Thurbeen/thurbox-mission-control)** — Every session at once as a live tile: `alt+o` opens the wall, `v` cycles three layouts, `enter` opens one.
 - **[thurbox-zen-rail](https://github.com/Thurbeen/thurbox-zen-rail)** — Gives the agent pane almost the full width: the hidden session list becomes a rail of status dots, with a peek card and a jump to the session that needs you.
-- **[thurbox-code-review](https://github.com/Thurbeen/thurbox-code-review)** — A Review tab beside Agent and Shell: the session's diff against its base branch, with notes sent to the agent.
+- **[thurbox-code-review](https://github.com/Thurbeen/thurbox-code-review)** — A review pane that takes the agent's place on `F7`: the session's diff against its base branch, with notes sent to the agent.
 - **[thurbox-auto-continue](https://github.com/Thurbeen/thurbox-auto-continue)** — When a Claude Code session hits its usage limit, waits for the reset and types `continue`, once. No LLM involved.
 - **[thurbox-fleetlens](https://github.com/Thurbeen/thurbox-fleetlens)** — Fleet Lens: browse Fleet v3 resources, Tasks first, in one keyboard-first float.
-- **[thurbox-doom](https://github.com/Thurbeen/thurbox-doom)** — DOOM's engine and WADs behind the Doom tab of thurbox-code-review's agent pane.
+- **[thurbox-doom](https://github.com/Thurbeen/thurbox-doom)** — DOOM's engine and WADs in a pane of their own, shown and hidden with `F5`.
 
 ## 🛰️ Fleet
 
