@@ -45,7 +45,7 @@ Every pane is a Lua file you own. These add to it:
 
 - **[vega](https://github.com/Thurbeen/vega)** — VEGA, a Mission Control for Fleet: one Task whose agent only dispatches work to worker Tasks, follows them and reports back.
 - **[herdr-fleetlens](https://github.com/Thurbeen/herdr-fleetlens)** — Fleet Lens for the Herdr app: a keyboard-first float over every Fleet resource kind, with Herdr's live sessions on top and a sidebar that wakes paused sessions.
-- **[fleet-reviewer](https://github.com/Thurbeen/fleet-reviewer)** — Fleet plugin that finds open pull and merge requests and starts one review Task per change, amended on every push until it merges or closes.
+- **[fleet-reviewer](https://github.com/Thurbeen/fleet-reviewer)** — Deprecated: use [thurstack](https://github.com/Thurbeen/thurstack), whose Fleet plugin serves the same review kinds and starts one review Task per open pull or merge request.
 - **[fleet-factory](https://github.com/Thurbeen/fleet-factory)** — Software factory on Fleet: ticket board to production and back, as infrastructure as code.
 - **[agent-observability](https://github.com/Thurbeen/agent-observability)** — Grafana dashboards, Prometheus alerts and an OpenTelemetry quick-start for Fleet, the thurbox interface and the agents they launch.
 
