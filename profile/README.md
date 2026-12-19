@@ -60,5 +60,5 @@ Every pane is a Lua file you own. These add to it:
 ## 🧰 More
 
 - **[gdcruiser](https://github.com/Thurbeen/gdcruiser)** — Static dependency analyzer for Godot: GDScript dependency graphs, cycle detection and architecture rules, ready for CI.
-- **[assetgen](https://github.com/Thurbeen/assetgen)** — A text prompt or a concept image to a game-ready low-poly 3D model, on one local GPU with open weights only.
+- **[assetsmith](https://github.com/Thurbeen/assetsmith)** — A text prompt or a concept image to a game-ready low-poly 3D model, on one local GPU with open weights only.
 - **[template](https://github.com/Thurbeen/template)** — Starter template for bootstrapping new projects.
